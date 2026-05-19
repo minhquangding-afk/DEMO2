@@ -1,6 +1,7 @@
 import './App.css';
 import avatar from './assets/gaixinh.png';
-
+  const title = ['Welcome to My React App', 'Hello, React!', 'React is Awesome!'];
+  const randomIndex = Math.floor(Math.random() * title.length);
 function App() {
   const name = 'MinhDQZ';
   const isFriend = true;
@@ -13,7 +14,7 @@ function App() {
 
   return (
     <div className="container">
-      <h1>Welcome to myapp</h1>
+      <h1>{title[randomIndex]}</h1>
       <p>This is a simple React app. Enjoy <strong>{name}</strong>!</p>
       <p className="text-muted"> {new Date().toLocaleDateString()} {new Date().toLocaleTimeString()} | 2+2 = {2 + 2}</p>
       
@@ -28,7 +29,6 @@ function App() {
       <p><strong>Age:</strong> {person.age}</p>
       <p><strong>Major:</strong> {person.major}</p>
       
-      {/* Duyệt mảng array bằng .map() ở đây */}
       <div className="hobbies-section">
         <strong>Hobbies:</strong>
         <ul className="hobby-list">
